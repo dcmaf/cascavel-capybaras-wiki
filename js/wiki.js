@@ -246,8 +246,9 @@
           <td class="ctr">${esc(p.pos)}</td>
           <td class="ctr">${esc(p.nfl)}</td>
           <td class="ctr">${esc(p.status)}</td>
-          <td class="num" data-val="${p.avg}">${p.avg.toFixed(1)}</td>
-          <td class="num" data-val="${p.total_pts}">${p.total_pts.toFixed(1)}</td>
+          <td class="num" data-val="${p.starts}">${p.starts}</td>
+          <td class="num" data-val="${p.started_pts}">${p.starts > 0 ? p.started_pts.toFixed(2) : "—"}</td>
+          <td class="num" data-val="${p.avg}">${p.starts > 0 ? p.avg.toFixed(2) : "—"}</td>
           <td>${esc(p.acquired)}</td>
           <td style="color:var(--text-muted);font-size:0.79rem;">${esc(p.usage)}</td>
         </tr>
@@ -651,7 +652,7 @@
     DATA.current_roster.forEach((p) => {
       index.push({
         title: `${p.player} (${p.pos} – ${p.nfl})`,
-        meta: `Active roster · ${p.avg.toFixed(1)} PPG · ${p.acquired}`,
+        meta: `Final roster · ${p.starts > 0 ? p.avg.toFixed(1) + " started PPG (" + p.starts + " starts)" : "0 starts"} · ${p.acquired}`,
         href: "#Active_roster",
       });
     });

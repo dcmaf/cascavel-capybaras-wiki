@@ -3030,7 +3030,7 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "DET",
       "status": "Final Roster (MVP)",
-      "note": "Inaugural #1 pick; 376.50 started pts (26.89 PPG), 45.7-pt W12 record; missed W14 (ankle)"
+      "note": "Inaugural #1 pick; 376.50 started pts in 14 starts (26.89 PPG), 45.70-pt W12 record; missed W14 (ankle)"
     },
     {
       "rd": 2,
@@ -3040,7 +3040,7 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "ATL",
       "status": "Released W16 (Concussion)",
-      "note": "14 starts; 23.9 pts W3 & 22.6 W14 before W15 concussion (0.0 pts)"
+      "note": "14 starts (168.70 pts, 12.05 PPG); 23.90 W3 & 22.60 W14 before W15 concussion (0.00 pts)"
     },
     {
       "rd": 3,
@@ -3050,7 +3050,7 @@ window.CAPYBARAS_DATA = {
       "pos": "TE",
       "nfl": "LV",
       "status": "Final Roster (TE1)",
-      "note": "10 starts (14.48 PPG); 24.7 pts W8; missed W1–2 (knee) & W11–12 (ankle)"
+      "note": "10 starts (139.20 pts, 13.92 PPG); 24.70 W8; missed W1–2 (knee) & W11–12 (ankle)"
     },
     {
       "rd": 4,
@@ -3060,7 +3060,7 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "NYJ",
       "status": "Final Roster",
-      "note": "10 starts; 18.8 pts in W1 debut, tailed off late (2.3 pts W12)"
+      "note": "6 starts (52.30 pts, 8.72 PPG); 18.80 pts in W1 debut, 2.30 in W12"
     },
     {
       "rd": 5,
@@ -3070,7 +3070,7 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "NYJ",
       "status": "Final Roster",
-      "note": "12 starts; 21.7 pts W3 and team-high 22.1 pts in W16 finale"
+      "note": "12 starts (144.80 pts, 12.07 PPG); 21.70 W3 and 22.10 in W16 finale"
     },
     {
       "rd": 6,
@@ -3079,8 +3079,8 @@ window.CAPYBARAS_DATA = {
       "player": "Jayden Daniels",
       "pos": "QB",
       "nfl": "WSH",
-      "status": "Released W14 (Ankle)",
-      "note": "Injured twice: W2 left elbow dislocation (missed W3–4), then W13 opening-drive left ankle roll (0.4 pts)"
+      "status": "Released W15 (Ankle)",
+      "note": "5 starts (56.96 pts, 11.39 PPG); W2 left elbow dislocation (missed W3–4) & W13 opening-drive left ankle roll (0.40 pts)"
     },
     {
       "rd": 7,
@@ -3090,7 +3090,7 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "WSH",
       "status": "Released",
-      "note": "Paired early as WSH stack; dropped mid-season"
+      "note": "0 starts; paired early as WSH stack"
     },
     {
       "rd": 8,
@@ -3100,7 +3100,7 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "CHI",
       "status": "Released",
-      "note": "Later claimed by Pisgah Waterdogs"
+      "note": "0 starts; later claimed by Pisgah Waterdogs"
     },
     {
       "rd": 9,
@@ -3109,8 +3109,8 @@ window.CAPYBARAS_DATA = {
       "player": "David Montgomery",
       "pos": "RB",
       "nfl": "HOU",
-      "status": "Released W14",
-      "note": "3-TD, 27.4-pt eruption in W1 Texans debut vs. Bills"
+      "status": "Released W13",
+      "note": "3 starts (35.10 pts); 3-TD, 27.40-pt eruption in W1 Texans debut vs. Bills"
     },
     {
       "rd": 10,
@@ -3120,7 +3120,7 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "NE",
       "status": "Released (IR)",
-      "note": "High-upside rookie RB flier"
+      "note": "1 start (3.40 pts in W3)"
     },
     {
       "rd": 11,
@@ -3130,7 +3130,7 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "PIT",
       "status": "Released",
-      "note": "Veteran depth pick"
+      "note": "0 starts; veteran depth pick"
     },
     {
       "rd": 12,
@@ -3140,7 +3140,7 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "TEN",
       "status": "Released",
-      "note": "Later claimed by Pisgah Waterdogs"
+      "note": "0 starts; later claimed by Pisgah Waterdogs"
     },
     {
       "rd": 13,
@@ -3150,7 +3150,7 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "LAR",
       "status": "Released",
-      "note": "Later picked up by Little Buff Babies"
+      "note": "0 starts; later picked up by Little Buff Babies"
     },
     {
       "rd": 14,
@@ -3160,7 +3160,7 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "CHI",
       "status": "Released (Re-signed W14)",
-      "note": "19.4 bench pts in W1; re-signed to start in W14 (15.7 pts)"
+      "note": "1 start: re-signed for W14 win-and-in finale (15.70 pts)"
     },
     {
       "rd": 15,
@@ -3170,7 +3170,7 @@ window.CAPYBARAS_DATA = {
       "pos": "D/ST",
       "nfl": "SEA",
       "status": "Streamed",
-      "note": "Round 15 defensive selection"
+      "note": "0 starts; streamed out prior to Week 1"
     },
     {
       "rd": 16,
@@ -3180,7 +3180,7 @@ window.CAPYBARAS_DATA = {
       "pos": "K",
       "nfl": "SF",
       "status": "Streamed",
-      "note": "Round 16 kicker selection; 10 pts in W1"
+      "note": "3 starts (23.00 pts, 7.67 PPG); 10.00 pts in W1 debut"
     }
   ],
   "current_roster": [
@@ -3190,21 +3190,11 @@ window.CAPYBARAS_DATA = {
       "pos": "QB",
       "nfl": "TEN",
       "status": "ACTIVE",
-      "avg": 16.08,
-      "total_pts": 241.2,
+      "starts": 2,
+      "started_pts": 30.04,
+      "avg": 15.02,
       "acquired": "Waivers / FA",
-      "usage": "Late-season QB1 after Daniels/Maye injuries; 26.1 bench W13, 21.5 W14"
-    },
-    {
-      "slot": "RB",
-      "player": "Emanuel Wilson",
-      "pos": "RB",
-      "nfl": "SEA",
-      "status": "ACTIVE",
-      "avg": 9.39,
-      "total_pts": 112.7,
-      "acquired": "Waivers / FA",
-      "usage": "W16 RB starter (12.9 pts)"
+      "usage": "2 starts (W14: 21.54 pts; W16: 8.50 pts) after Daniels' W13 ankle injury"
     },
     {
       "slot": "RB",
@@ -3212,10 +3202,23 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "TB",
       "status": "ACTIVE",
-      "avg": 5.04,
-      "total_pts": 65.5,
+      "starts": 2,
+      "started_pts": 41.7,
+      "avg": 20.85,
       "acquired": "Waivers / FA",
-      "usage": "Consolation breakout RB: 21.3 pts (W15) & 20.4 pts (W16)"
+      "usage": "2 consolation starts: 21.30 pts (W15) & 20.40 pts (W16)"
+    },
+    {
+      "slot": "RB",
+      "player": "Emanuel Wilson",
+      "pos": "RB",
+      "nfl": "SEA",
+      "status": "ACTIVE",
+      "starts": 1,
+      "started_pts": 12.9,
+      "avg": 12.9,
+      "acquired": "Waivers / FA",
+      "usage": "1 start (W16 5th-Place Game: 12.90 pts)"
     },
     {
       "slot": "WR",
@@ -3223,10 +3226,11 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "NYJ",
       "status": "ACTIVE",
-      "avg": 11.71,
-      "total_pts": 164.0,
+      "starts": 12,
+      "started_pts": 144.8,
+      "avg": 12.07,
       "acquired": "Draft (Rd 5, Pk 33)",
-      "usage": "12 starts; 22.1 pts in W16 finale, 21.7 pts in W3"
+      "usage": "12 starts; W16 finale high 22.10 pts, 21.70 pts in W3"
     },
     {
       "slot": "WR",
@@ -3234,10 +3238,11 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "CHI",
       "status": "ACTIVE",
-      "avg": 10.74,
-      "total_pts": 161.1,
+      "starts": 8,
+      "started_pts": 87.8,
+      "avg": 10.97,
       "acquired": "Waivers / FA",
-      "usage": "Rookie WR waiver gem; 18.2 pts in W15"
+      "usage": "8 starts; W7 high 21.70 pts, 17.20 pts in W9"
     },
     {
       "slot": "TE",
@@ -3245,10 +3250,11 @@ window.CAPYBARAS_DATA = {
       "pos": "TE",
       "nfl": "LV",
       "status": "ACTIVE",
-      "avg": 14.71,
-      "total_pts": 161.8,
+      "starts": 10,
+      "started_pts": 139.2,
+      "avg": 13.92,
       "acquired": "Draft (Rd 3, Pk 17)",
-      "usage": "TE1 when healthy (14.7 PPG); missed W1–2 (knee) & W11–12 (ankle)"
+      "usage": "10 starts; W8 high 24.70 pts; missed W1–2 (knee) & W11–12 (ankle)"
     },
     {
       "slot": "FLEX",
@@ -3256,10 +3262,11 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "DET",
       "status": "QUESTIONABLE",
+      "starts": 14,
+      "started_pts": 376.5,
       "avg": 26.89,
-      "total_pts": 376.5,
       "acquired": "Draft (Rd 1, Pk 1)",
-      "usage": "Franchise MVP; 26.7 PPG, 5 games of 30+ pts, W12 45.7-pt record"
+      "usage": "Franchise MVP; five 30+ pt starts, W12 45.70-pt record; missed W14 (ankle)"
     },
     {
       "slot": "D/ST",
@@ -3267,10 +3274,11 @@ window.CAPYBARAS_DATA = {
       "pos": "D/ST",
       "nfl": "HOU",
       "status": "NORMAL",
-      "avg": 5.8,
-      "total_pts": 87.0,
+      "starts": 6,
+      "started_pts": 58.0,
+      "avg": 9.67,
       "acquired": "Waivers / FA",
-      "usage": "6 starts; 15.0 pts in W5, 10.0 pts in W16 finale"
+      "usage": "6 starts; 15.00 pts (W5 & W11), 10.00 pts in W16 finale"
     },
     {
       "slot": "K",
@@ -3278,32 +3286,11 @@ window.CAPYBARAS_DATA = {
       "pos": "K",
       "nfl": "LV",
       "status": "ACTIVE",
-      "avg": 10.13,
-      "total_pts": 152.0,
+      "starts": 2,
+      "started_pts": 22.0,
+      "avg": 11.0,
       "acquired": "Waivers / FA",
-      "usage": "W16 kicker; 14.0 pts (W15), 10.0 pts (W16)"
-    },
-    {
-      "slot": "BE",
-      "player": "Anthony Richardson Sr.",
-      "pos": "QB",
-      "nfl": "IND",
-      "status": "ACTIVE",
-      "avg": 11.02,
-      "total_pts": 77.16,
-      "acquired": "Waivers / FA",
-      "usage": "W15 consolation starter (16.4 pts)"
-    },
-    {
-      "slot": "BE",
-      "player": "Braelon Allen",
-      "pos": "RB",
-      "nfl": "NYJ",
-      "status": "ACTIVE",
-      "avg": 10.92,
-      "total_pts": 163.8,
-      "acquired": "Waivers / FA",
-      "usage": "Late-season RB stash; 19.1 (W15) & 19.5 (W16) on bench"
+      "usage": "2 starts across two stints: 12.00 pts (W6) & 10.00 pts (W16)"
     },
     {
       "slot": "BE",
@@ -3311,21 +3298,23 @@ window.CAPYBARAS_DATA = {
       "pos": "TE",
       "nfl": "KC",
       "status": "ACTIVE",
-      "avg": 10.69,
-      "total_pts": 160.4,
+      "starts": 6,
+      "started_pts": 78.5,
+      "avg": 13.08,
       "acquired": "Waivers / FA",
-      "usage": "Key mid-season waiver TE; 20.6 pts in W2, 19.5 on bench W14"
+      "usage": "6 starts bridging Bowers' absences; 22.40 pts (W11), 20.60 pts (W2)"
     },
     {
       "slot": "BE",
-      "player": "Ollie Gordon II",
+      "player": "Braelon Allen",
       "pos": "RB",
-      "nfl": "MIA",
+      "nfl": "NYJ",
       "status": "ACTIVE",
-      "avg": 10.08,
-      "total_pts": 131.0,
+      "starts": 4,
+      "started_pts": 68.2,
+      "avg": 17.05,
       "acquired": "Waivers / FA",
-      "usage": "Mid-season RB waiver pickup; 6 starts"
+      "usage": "4 starts (W5–8); 22.30 pts in W8, 18.10 pts in W5"
     },
     {
       "slot": "BE",
@@ -3333,10 +3322,35 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "NYJ",
       "status": "ACTIVE",
-      "avg": 9.98,
-      "total_pts": 99.8,
+      "starts": 6,
+      "started_pts": 52.3,
+      "avg": 8.72,
       "acquired": "Draft (Rd 4, Pk 32)",
-      "usage": "10 starts; 18.8 pts in W1 debut"
+      "usage": "6 starts; 18.80 pts in W1 debut, 2.30 pts in W12"
+    },
+    {
+      "slot": "BE",
+      "player": "Ollie Gordon II",
+      "pos": "RB",
+      "nfl": "MIA",
+      "status": "ACTIVE",
+      "starts": 5,
+      "started_pts": 39.6,
+      "avg": 7.92,
+      "acquired": "Waivers / FA",
+      "usage": "5 starts (W8–11, W13); high 13.50 pts in W10"
+    },
+    {
+      "slot": "BE",
+      "player": "Anthony Richardson Sr.",
+      "pos": "QB",
+      "nfl": "IND",
+      "status": "ACTIVE",
+      "starts": 1,
+      "started_pts": 16.4,
+      "avg": 16.4,
+      "acquired": "Waivers / FA",
+      "usage": "1 start (W15 Consolation Semifinal: 16.40 pts)"
     },
     {
       "slot": "BE",
@@ -3344,10 +3358,11 @@ window.CAPYBARAS_DATA = {
       "pos": "RB",
       "nfl": "CIN",
       "status": "QUESTIONABLE",
-      "avg": 7.46,
-      "total_pts": 111.9,
+      "starts": 0,
+      "started_pts": 0.0,
+      "avg": 0.0,
       "acquired": "Waivers / FA",
-      "usage": "30.1 pts on W16 bench filling in for injured Chase Brown"
+      "usage": "Acquired for W16; 0 starts (bench depth)"
     },
     {
       "slot": "BE",
@@ -3355,10 +3370,11 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "NYG",
       "status": "ACTIVE",
-      "avg": 5.55,
-      "total_pts": 83.3,
+      "starts": 0,
+      "started_pts": 0.0,
+      "avg": 0.0,
       "acquired": "Waivers / FA",
-      "usage": "Late-season WR depth stash"
+      "usage": "Acquired for W16; 0 starts (bench depth)"
     }
   ],
   "league_timeline": [
