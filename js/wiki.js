@@ -103,7 +103,7 @@
             <td class="num" data-val="${t.diff}">${diffStr}</td>
             <td class="ctr" data-val="${t.acq}">${t.acq} / ${t.drops}</td>
             <td class="ctr">${esc(t.streak)}</td>
-            <td class="num" data-val="${t.playoff_pct}">${t.playoff_pct.toFixed(1)}%</td>
+            <td data-val="${t.rank}">${esc(t.playoff_result)}</td>
           </tr>
         `;
       })
@@ -135,10 +135,12 @@
     const rows = [];
     DATA.weekly_boxes.forEach((w) => {
       const marginStr = (w.margin >= 0 ? "+" : "") + w.margin.toFixed(2);
-      const isHighlight = w.week === 5 || w.week === 12 || w.week === 1;
+      const isHighlight = w.week === 5 || w.week === 12 || w.week === 1 || w.week === 14 || w.week === 16;
+      const wkLabel = w.week <= 14 ? `W${w.week}` : `W${w.week}*`;
+      const phaseNote = w.week === 15 ? `<div style="font-size:0.72rem;color:var(--text-muted);">Consol. Semi</div>` : w.week === 16 ? `<div style="font-size:0.72rem;color:var(--capy-green);font-weight:600;">5th-Place Game</div>` : "";
       rows.push(`
         <tr class="${isHighlight ? "row-capybaras" : ""}">
-          <td class="ctr"><strong>W${w.week}</strong></td>
+          <td class="ctr"><strong>${wkLabel}</strong>${phaseNote}</td>
           <td>${esc(w.opp_name)}</td>
           <td class="ctr"><span class="res-badge res-${w.result}">${w.result}</span></td>
           <td class="num"><strong>${w.score.toFixed(2)}</strong></td>
@@ -152,7 +154,7 @@
           <td colspan="9">
             <div class="boxscore-panel">
               <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.55rem;">
-                <strong>Week ${w.week} Box Score — Cascavel Capybaras ${w.score.toFixed(2)} vs. ${esc(w.opp_name)} ${w.opp_score.toFixed(2)} (${w.result}, ${marginStr})</strong>
+                <strong>Week ${w.week} (${esc(w.phase || "Regular Season")}) — Cascavel Capybaras ${w.score.toFixed(2)} vs. ${esc(w.opp_name)} ${w.opp_score.toFixed(2)} (${w.result}, ${marginStr})</strong>
                 <span style="font-size:0.78rem;color:var(--text-muted);">Starter Proj: ${w.projected.toFixed(2)} pts · Bench Total: ${w.bench_total.toFixed(2)} pts</span>
               </div>
               <div class="boxscore-grid">
@@ -245,8 +247,7 @@
           <td class="ctr">${esc(p.nfl)}</td>
           <td class="ctr">${esc(p.status)}</td>
           <td class="num" data-val="${p.avg}">${p.avg.toFixed(1)}</td>
-          <td class="num" data-val="${p.w13_proj}">${p.w13_proj.toFixed(1)}</td>
-          <td class="num" data-val="${p.ros}">${p.ros.toFixed(1)}</td>
+          <td class="num" data-val="${p.total_pts}">${p.total_pts.toFixed(1)}</td>
           <td>${esc(p.acquired)}</td>
           <td style="color:var(--text-muted);font-size:0.79rem;">${esc(p.usage)}</td>
         </tr>
@@ -387,9 +388,15 @@
     const xLabels = weeks
       .map(
         (w, i) => `
-        <text x="${xAt(i)}" y="${H - 12}" text-anchor="middle" font-size="11" fill="var(--text-muted)">W${w.week}</text>`
+        <text x="${xAt(i)}" y="${H - 12}" text-anchor="middle" font-size="10.5" fill="var(--text-muted)">${w.week <= 14 ? "W" + w.week : "W" + w.week + "*"}</text>`
       )
       .join("");
+
+    const consolDividerX = weeks.length > 14 ? (xAt(13) + xAt(14)) / 2 : null;
+    const consolDivider = consolDividerX
+      ? `<line x1="${consolDividerX.toFixed(1)}" y1="${pad.top}" x2="${consolDividerX.toFixed(1)}" y2="${H - pad.bottom}" stroke="var(--border-subtle)" stroke-width="1.2" stroke-dasharray="3 3" />
+         <text x="${(consolDividerX + 4).toFixed(1)}" y="${pad.top + 10}" text-anchor="start" font-size="9.5" fill="var(--text-muted)">Consol.</text>`
+      : "";
 
     const dots = weeks
       .map((w, i) => {
@@ -399,12 +406,14 @@
         const fill = w.result === "W" ? "#1b4d3e" : "#b32424";
         return `
           <circle cx="${cx}" cy="${oppCy}" r="3.5" fill="var(--text-subtle)" opacity="0.65" />
-          <circle class="chart-dot" data-idx="${i}" cx="${cx}" cy="${cy}" r="5.5" fill="${fill}" stroke="#ffffff" stroke-width="1.8" style="cursor:pointer;" />
+          <circle class="chart-dot" data-idx="${i}" cx="${cx}" cy="${cy}" r="5.2" fill="${fill}" stroke="#ffffff" stroke-width="1.8" style="cursor:pointer;" />
           ${
             w.week === 5
-              ? `<text x="${cx}" y="${cy - 11}" text-anchor="middle" font-size="10.5" font-weight="700" fill="var(--capy-green)">178.9 (Record)</text>`
+              ? `<text x="${cx}" y="${cy - 11}" text-anchor="middle" font-size="10" font-weight="700" fill="var(--capy-green)">178.9 (Record)</text>`
               : w.week === 12
-              ? `<text x="${cx - 6}" y="${cy - 11}" text-anchor="end" font-size="10" font-weight="700" fill="var(--capy-green)">Gibbs 45.7</text>`
+              ? `<text x="${cx}" y="${cy - 11}" text-anchor="middle" font-size="9.5" font-weight="700" fill="var(--capy-green)">Gibbs 45.7</text>`
+              : w.week === 13
+              ? `<text x="${cx}" y="${cy + 16}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#b32424">Daniels 0.4</text>`
               : ""
           }
         `;
@@ -414,6 +423,7 @@
     container.innerHTML = `
       <svg viewBox="0 0 ${W} ${H}" width="100%" height="auto" role="img" aria-label="Cascavel Capybaras 2026 weekly scoring chart">
         ${gridLines}
+        ${consolDivider}
         <path d="${areaPath}" fill="#1b4d3e" opacity="0.08" />
         <line x1="${pad.left}" y1="${avgY}" x2="${W - pad.right}" y2="${avgY}" stroke="#d4a017" stroke-width="1.5" stroke-dasharray="5 4" />
         <text x="${W - pad.right}" y="${avgY - 5}" text-anchor="end" font-size="10" fill="#a87c0f" font-weight="600">League Avg (${lgAvg.toFixed(1)})</text>

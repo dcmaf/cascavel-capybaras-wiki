@@ -1,4 +1,4 @@
-// Verified ESPN Fantasy Football Archive Data — Cascavel Capybaras (2026)
+// Verified ESPN Fantasy Football Final Season Archive — Cascavel Capybaras (2026)
 window.CAPYBARAS_DATA = {
   "meta": {
     "team_name": "Cascavel Capybaras",
@@ -7,153 +7,163 @@ window.CAPYBARAS_DATA = {
     "league": "Cousins and Peeps",
     "league_id": 1969517722,
     "season": 2026,
-    "as_of": "December 2, 2026 (Entering Week 13)",
-    "record": "7–5",
-    "standing": "4th of 8",
-    "points_for": 1494.84,
-    "points_against": 1439.52,
-    "ppg": 124.57,
-    "opp_ppg": 119.96,
-    "league_avg_ppg": 115.67,
-    "playoff_pct": 65.6,
-    "acquisitions": 37,
-    "drops": 38,
-    "trades": 0,
-    "waiver_priority": 5
+    "as_of": "December 29, 2026 (Final 2026 Season Archive)",
+    "record": "7–7",
+    "overall_record": "9–7",
+    "standing": "5th of 8 (Consolation Champion)",
+    "points_for": 1697.48,
+    "points_against": 1667.28,
+    "all_points_for": 1936.98,
+    "all_points_against": 1886.72,
+    "ppg": 121.25,
+    "opp_ppg": 119.09,
+    "league_avg_ppg": 114.3,
+    "acquisitions": 53,
+    "drops": 54,
+    "trades": 0
   },
   "standings_2026": [
     {
       "rank": 1,
-      "team": "Sloppy Mudpies",
-      "abbrev": "MUD",
-      "owner": "Isaac Nicchitta",
-      "wins": 11,
-      "losses": 1,
-      "pf": 1605.58,
-      "pa": 1282.44,
-      "diff": 323.14,
-      "acq": 20,
-      "drops": 20,
-      "streak": "W11",
-      "playoff_pct": 100.0,
+      "reg_seed": 3,
+      "team": "Charlotte Innuendos",
+      "abbrev": "INNU",
+      "owner": "Jay Varela",
+      "wins": 10,
+      "losses": 4,
+      "pf": 1726.7,
+      "pa": 1532.42,
+      "diff": 194.28,
+      "acq": 17,
+      "drops": 17,
+      "streak": "W3",
+      "playoff_result": "Champion (2–0 PO)",
       "is_capy": false
     },
     {
       "rank": 2,
-      "team": "Little Buff Babies",
-      "abbrev": "LBBs",
-      "owner": "Alexis Zuckerman",
-      "wins": 9,
-      "losses": 3,
-      "pf": 1389.24,
-      "pa": 1232.14,
-      "diff": 157.1,
-      "acq": 10,
-      "drops": 9,
-      "streak": "W4",
-      "playoff_pct": 100.0,
+      "reg_seed": 4,
+      "team": "Bryce's Bumbling Baboons",
+      "abbrev": "BBB",
+      "owner": "Sam Widmayer",
+      "wins": 8,
+      "losses": 6,
+      "pf": 1619.44,
+      "pa": 1608.72,
+      "diff": 10.72,
+      "acq": 17,
+      "drops": 17,
+      "streak": "W1",
+      "playoff_result": "Runner-Up (1–1 PO)",
       "is_capy": false
     },
     {
       "rank": 3,
-      "team": "Charlotte Innuendos",
-      "abbrev": "INNU",
-      "owner": "Jay Varela",
-      "wins": 8,
-      "losses": 4,
-      "pf": 1496.04,
-      "pa": 1347.98,
-      "diff": 148.06,
-      "acq": 14,
-      "drops": 14,
-      "streak": "W1",
-      "playoff_pct": 91.1,
+      "reg_seed": 1,
+      "team": "Sloppy Mudpies",
+      "abbrev": "MUD",
+      "owner": "Isaac Nicchitta",
+      "wins": 13,
+      "losses": 1,
+      "pf": 1837.5,
+      "pa": 1488.9,
+      "diff": 348.6,
+      "acq": 23,
+      "drops": 23,
+      "streak": "W13",
+      "playoff_result": "3rd Place (1–1 PO)",
       "is_capy": false
     },
     {
       "rank": 4,
+      "reg_seed": 2,
+      "team": "Little Buff Babies",
+      "abbrev": "LBBs",
+      "owner": "Alexis Zuckerman",
+      "wins": 9,
+      "losses": 5,
+      "pf": 1564.84,
+      "pa": 1470.36,
+      "diff": 94.48,
+      "acq": 14,
+      "drops": 14,
+      "streak": "L2",
+      "playoff_result": "4th Place (0–2 PO)",
+      "is_capy": false
+    },
+    {
+      "rank": 5,
+      "reg_seed": 5,
       "team": "Cascavel Capybaras",
       "abbrev": "CPY",
       "owner": "Marc Friedman",
       "wins": 7,
-      "losses": 5,
-      "pf": 1494.84,
-      "pa": 1439.52,
-      "diff": 55.32,
-      "acq": 37,
-      "drops": 38,
-      "streak": "W1",
-      "playoff_pct": 65.6,
+      "losses": 7,
+      "pf": 1697.48,
+      "pa": 1667.28,
+      "diff": 30.2,
+      "acq": 53,
+      "drops": 54,
+      "streak": "L2",
+      "playoff_result": "5th · Consol. Champ (2–0)",
       "is_capy": true
     },
     {
-      "rank": 5,
-      "team": "Bryce's Bumbling Baboons",
-      "abbrev": "BBB",
-      "owner": "Sam Widmayer",
-      "wins": 7,
-      "losses": 5,
-      "pf": 1416.22,
-      "pa": 1404.7,
-      "diff": 11.52,
-      "acq": 13,
-      "drops": 13,
-      "streak": "L1",
-      "playoff_pct": 43.3,
-      "is_capy": false
-    },
-    {
       "rank": 6,
-      "team": "Carolina Corndawgz",
-      "abbrev": "DOGZ",
-      "owner": "Mira Varela",
-      "wins": 3,
-      "losses": 9,
-      "pf": 1316.5,
-      "pa": 1480.08,
-      "diff": -163.58,
-      "acq": 10,
-      "drops": 9,
-      "streak": "L1",
-      "playoff_pct": 0,
+      "reg_seed": 7,
+      "team": "The Pisgah Waterdogs",
+      "abbrev": "TPW",
+      "owner": "Christopher Nicchitta",
+      "wins": 4,
+      "losses": 10,
+      "pf": 1461.72,
+      "pa": 1584.34,
+      "diff": -122.62,
+      "acq": 49,
+      "drops": 50,
+      "streak": "W2",
+      "playoff_result": "6th Place (1–1 Cons.)",
       "is_capy": false
     },
     {
       "rank": 7,
-      "team": "The Pisgah Waterdogs",
-      "abbrev": "TPW",
-      "owner": "Christopher Nicchitta",
-      "wins": 2,
+      "reg_seed": 6,
+      "team": "Carolina Corndawgz",
+      "abbrev": "DOGZ",
+      "owner": "Mira Varela",
+      "wins": 4,
       "losses": 10,
-      "pf": 1191.18,
-      "pa": 1417.46,
-      "diff": -226.28,
-      "acq": 36,
-      "drops": 38,
-      "streak": "L6",
-      "playoff_pct": 0,
+      "pf": 1522.22,
+      "pa": 1692.14,
+      "diff": -169.92,
+      "acq": 12,
+      "drops": 11,
+      "streak": "L1",
+      "playoff_result": "7th Place (1–1 Cons.)",
       "is_capy": false
     },
     {
       "rank": 8,
+      "reg_seed": 8,
       "team": "D’s Nuts",
       "abbrev": "DSn",
       "owner": "Derek Widmayer",
       "wins": 1,
-      "losses": 11,
-      "pf": 1194.34,
-      "pa": 1499.62,
-      "diff": -305.28,
-      "acq": 16,
-      "drops": 18,
-      "streak": "L3",
-      "playoff_pct": 0,
+      "losses": 13,
+      "pf": 1372.18,
+      "pa": 1757.92,
+      "diff": -385.74,
+      "acq": 20,
+      "drops": 22,
+      "streak": "L5",
+      "playoff_result": "8th Place (0–2 Cons.)",
       "is_capy": false
     }
   ],
   "weekly_boxes": [
     {
       "week": 1,
+      "phase": "Regular Season",
       "score": 142.96,
       "projected": 111.5,
       "opp_name": "D’s Nuts",
@@ -309,6 +319,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 2,
+      "phase": "Regular Season",
       "score": 96.84,
       "projected": 117.06,
       "opp_name": "Little Buff Babies",
@@ -456,6 +467,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 3,
+      "phase": "Regular Season",
       "score": 145.6,
       "projected": 118.52,
       "opp_name": "Carolina Corndawgz",
@@ -611,6 +623,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 4,
+      "phase": "Regular Season",
       "score": 92.24,
       "projected": 120.41,
       "opp_name": "Sloppy Mudpies",
@@ -766,6 +779,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 5,
+      "phase": "Regular Season",
       "score": 178.86,
       "projected": 119.83,
       "opp_name": "The Pisgah Waterdogs",
@@ -898,7 +912,7 @@ window.CAPYBARAS_DATA = {
           "position": "TE",
           "slot": "BE",
           "proTeam": "KC",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -921,6 +935,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 6,
+      "phase": "Regular Season",
       "score": 101.3,
       "projected": 112.53,
       "opp_name": "Charlotte Innuendos",
@@ -1013,7 +1028,7 @@ window.CAPYBARAS_DATA = {
           "position": "RB",
           "slot": "BE",
           "proTeam": "DET",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -1053,7 +1068,7 @@ window.CAPYBARAS_DATA = {
           "position": "RB",
           "slot": "BE",
           "proTeam": "MIA",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -1076,6 +1091,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 7,
+      "phase": "Regular Season",
       "score": 122.34,
       "projected": 128.06,
       "opp_name": "Bryce's Bumbling Baboons",
@@ -1176,7 +1192,7 @@ window.CAPYBARAS_DATA = {
           "position": "QB",
           "slot": "BE",
           "proTeam": "WSH",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -1231,6 +1247,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 8,
+      "phase": "Regular Season",
       "score": 123.76,
       "projected": 132.28,
       "opp_name": "D’s Nuts",
@@ -1339,7 +1356,7 @@ window.CAPYBARAS_DATA = {
           "position": "RB",
           "slot": "BE",
           "proTeam": "HOU",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -1371,7 +1388,7 @@ window.CAPYBARAS_DATA = {
           "position": "RB",
           "slot": "IR",
           "proTeam": "NO",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -1386,6 +1403,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 9,
+      "phase": "Regular Season",
       "score": 112.26,
       "projected": 130.1,
       "opp_name": "Little Buff Babies",
@@ -1541,6 +1559,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 10,
+      "phase": "Regular Season",
       "score": 126.72,
       "projected": 128.03,
       "opp_name": "Carolina Corndawgz",
@@ -1673,7 +1692,7 @@ window.CAPYBARAS_DATA = {
           "position": "WR",
           "slot": "BE",
           "proTeam": "CHI",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -1696,6 +1715,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 11,
+      "phase": "Regular Season",
       "score": 130.96,
       "projected": 121.18,
       "opp_name": "Sloppy Mudpies",
@@ -1788,7 +1808,7 @@ window.CAPYBARAS_DATA = {
           "position": "WR",
           "slot": "BE",
           "proTeam": "ATL",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -1820,7 +1840,7 @@ window.CAPYBARAS_DATA = {
           "position": "QB",
           "slot": "BE",
           "proTeam": "NE",
-          "points": 0,
+          "points": 0.0,
           "projected": 0.0
         },
         {
@@ -1851,6 +1871,7 @@ window.CAPYBARAS_DATA = {
     },
     {
       "week": 12,
+      "phase": "Regular Season",
       "score": 121.0,
       "projected": 126.27,
       "opp_name": "The Pisgah Waterdogs",
@@ -2003,142 +2024,733 @@ window.CAPYBARAS_DATA = {
           "projected": 8.67
         }
       ]
-    }
-  ],
-  "upcoming": [
+    },
     {
       "week": 13,
+      "phase": "Regular Season",
+      "score": 93.2,
+      "projected": 120.24,
       "opp_name": "Charlotte Innuendos",
-      "opp_record": "8–4 (3rd)",
-      "stakes": "Playoff seeding showdown (1.20 PF separates teams)"
+      "opp_score": 109.52,
+      "result": "L",
+      "margin": -16.32,
+      "mvp": {
+        "name": "Tyler Allgeier",
+        "points": 21.3,
+        "pos": "RB"
+      },
+      "bench_total": 54.8,
+      "starters": [
+        {
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "slot": "RB",
+          "proTeam": "DET",
+          "points": 21.0,
+          "projected": 26.28
+        },
+        {
+          "name": "Drake London",
+          "position": "WR",
+          "slot": "WR",
+          "proTeam": "ATL",
+          "points": 18.8,
+          "projected": 12.86
+        },
+        {
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "slot": "QB",
+          "proTeam": "WSH",
+          "points": 0.4,
+          "projected": 21.63
+        },
+        {
+          "name": "Travis Kelce",
+          "position": "TE",
+          "slot": "TE",
+          "proTeam": "KC",
+          "points": 4.9,
+          "projected": 8.86
+        },
+        {
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "slot": "RB",
+          "proTeam": "MIA",
+          "points": 4.6,
+          "projected": 12.03
+        },
+        {
+          "name": "Cam Little",
+          "position": "K",
+          "slot": "K",
+          "proTeam": "JAX",
+          "points": 3.0,
+          "projected": 9.92
+        },
+        {
+          "name": "Buccaneers D/ST",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "proTeam": "TB",
+          "points": 11.0,
+          "projected": 7.1
+        },
+        {
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "slot": "WR",
+          "proTeam": "TB",
+          "points": 8.2,
+          "projected": 9.88
+        },
+        {
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "slot": "RB/WR/TE",
+          "proTeam": "ARI",
+          "points": 21.3,
+          "projected": 11.68
+        }
+      ],
+      "bench": [
+        {
+          "name": "Brock Bowers",
+          "position": "TE",
+          "slot": "IR",
+          "proTeam": "LV",
+          "points": 0.0,
+          "projected": 0.0
+        },
+        {
+          "name": "Breece Hall",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "NYJ",
+          "points": 0.0,
+          "projected": 0.0
+        },
+        {
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "NYJ",
+          "points": 0.0,
+          "projected": 0.0
+        },
+        {
+          "name": "Luther Burden III",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "CHI",
+          "points": 6.0,
+          "projected": 9.31
+        },
+        {
+          "name": "Rashee Rice",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "KC",
+          "points": 7.2,
+          "projected": 7.99
+        },
+        {
+          "name": "Emmett Johnson",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "KC",
+          "points": 4.5,
+          "projected": 5.82
+        },
+        {
+          "name": "Cam Ward",
+          "position": "QB",
+          "slot": "BE",
+          "proTeam": "TEN",
+          "points": 26.1,
+          "projected": 14.93
+        },
+        {
+          "name": "Browns D/ST",
+          "position": "D/ST",
+          "slot": "BE",
+          "proTeam": "CLE",
+          "points": 11.0,
+          "projected": 4.28
+        }
+      ]
     },
     {
       "week": 14,
+      "phase": "Regular Season",
+      "score": 109.44,
+      "projected": 111.15,
       "opp_name": "Bryce's Bumbling Baboons",
-      "opp_record": "7–5 (5th)",
-      "stakes": "Regular-season finale; potential win-and-in playoff decider"
+      "opp_score": 118.24,
+      "result": "L",
+      "margin": -8.8,
+      "mvp": {
+        "name": "Drake London",
+        "points": 22.6,
+        "pos": "WR"
+      },
+      "bench_total": 51.66,
+      "starters": [
+        {
+          "name": "Drake London",
+          "position": "WR",
+          "slot": "WR",
+          "proTeam": "ATL",
+          "points": 22.6,
+          "projected": 10.71
+        },
+        {
+          "name": "Brock Bowers",
+          "position": "TE",
+          "slot": "TE",
+          "proTeam": "LV",
+          "points": 7.0,
+          "projected": 13.07
+        },
+        {
+          "name": "Breece Hall",
+          "position": "RB",
+          "slot": "RB",
+          "proTeam": "NYJ",
+          "points": 7.1,
+          "projected": 11.16
+        },
+        {
+          "name": "Luther Burden III",
+          "position": "WR",
+          "slot": "WR",
+          "proTeam": "CHI",
+          "points": 13.1,
+          "projected": 10.53
+        },
+        {
+          "name": "Cam Little",
+          "position": "K",
+          "slot": "K",
+          "proTeam": "JAX",
+          "points": 9.0,
+          "projected": 10.41
+        },
+        {
+          "name": "Cam Ward",
+          "position": "QB",
+          "slot": "QB",
+          "proTeam": "TEN",
+          "points": 21.54,
+          "projected": 16.4
+        },
+        {
+          "name": "Browns D/ST",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "proTeam": "CLE",
+          "points": 8.0,
+          "projected": 7.14
+        },
+        {
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "slot": "RB",
+          "proTeam": "CHI",
+          "points": 15.7,
+          "projected": 16.26
+        },
+        {
+          "name": "Sione Vaki",
+          "position": "RB",
+          "slot": "RB/WR/TE",
+          "proTeam": "DET",
+          "points": 5.4,
+          "projected": 15.47
+        }
+      ],
+      "bench": [
+        {
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "DET",
+          "points": 0.0,
+          "projected": 0.0
+        },
+        {
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "NYJ",
+          "points": 7.1,
+          "projected": 10.53
+        },
+        {
+          "name": "Jayden Daniels",
+          "position": "QB",
+          "slot": "BE",
+          "proTeam": "WSH",
+          "points": 14.66,
+          "projected": 17.79
+        },
+        {
+          "name": "Travis Kelce",
+          "position": "TE",
+          "slot": "BE",
+          "proTeam": "KC",
+          "points": 19.5,
+          "projected": 8.82
+        },
+        {
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "slot": "IR",
+          "proTeam": "MIA",
+          "points": 0.0,
+          "projected": 0.0
+        },
+        {
+          "name": "Rashee Rice",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "KC",
+          "points": 4.0,
+          "projected": 8.26
+        },
+        {
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "TB",
+          "points": 6.4,
+          "projected": 9.52
+        },
+        {
+          "name": "Packers D/ST",
+          "position": "D/ST",
+          "slot": "BE",
+          "proTeam": "GB",
+          "points": 0.0,
+          "projected": 3.94
+        }
+      ]
+    },
+    {
+      "week": 15,
+      "phase": "Consolation Semifinal",
+      "score": 115.0,
+      "projected": 120.58,
+      "opp_name": "Carolina Corndawgz",
+      "opp_score": 100.74,
+      "result": "W",
+      "margin": 14.26,
+      "mvp": {
+        "name": "Jahmyr Gibbs",
+        "points": 28.7,
+        "pos": "RB"
+      },
+      "bench_total": 85.26,
+      "starters": [
+        {
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "slot": "RB",
+          "proTeam": "DET",
+          "points": 28.7,
+          "projected": 20.66
+        },
+        {
+          "name": "Drake London",
+          "position": "WR",
+          "slot": "WR",
+          "proTeam": "ATL",
+          "points": 0.0,
+          "projected": 12.01
+        },
+        {
+          "name": "Brock Bowers",
+          "position": "TE",
+          "slot": "TE",
+          "proTeam": "LV",
+          "points": 15.5,
+          "projected": 10.97
+        },
+        {
+          "name": "Breece Hall",
+          "position": "RB",
+          "slot": "RB/WR/TE",
+          "proTeam": "NYJ",
+          "points": 5.4,
+          "projected": 12.38
+        },
+        {
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "slot": "WR",
+          "proTeam": "NYJ",
+          "points": 15.7,
+          "projected": 11.04
+        },
+        {
+          "name": "Packers D/ST",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "proTeam": "GB",
+          "points": 10.0,
+          "projected": 7.11
+        },
+        {
+          "name": "Spencer Shrader",
+          "position": "K",
+          "slot": "K",
+          "proTeam": "IND",
+          "points": 2.0,
+          "projected": 11.54
+        },
+        {
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "slot": "QB",
+          "proTeam": "IND",
+          "points": 16.4,
+          "projected": 19.91
+        },
+        {
+          "name": "Sean Tucker",
+          "position": "RB",
+          "slot": "RB",
+          "proTeam": "TB",
+          "points": 21.3,
+          "projected": 14.96
+        }
+      ],
+      "bench": [
+        {
+          "name": "Travis Kelce",
+          "position": "TE",
+          "slot": "BE",
+          "proTeam": "KC",
+          "points": 8.7,
+          "projected": 9.54
+        },
+        {
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "slot": "IR",
+          "proTeam": "MIA",
+          "points": 0.0,
+          "projected": 0.0
+        },
+        {
+          "name": "Luther Burden III",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "CHI",
+          "points": 18.2,
+          "projected": 10.12
+        },
+        {
+          "name": "Emeka Egbuka",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "TB",
+          "points": 3.1,
+          "projected": 9.96
+        },
+        {
+          "name": "Cam Ward",
+          "position": "QB",
+          "slot": "BE",
+          "proTeam": "TEN",
+          "points": 18.76,
+          "projected": 18.09
+        },
+        {
+          "name": "Kyle Monangai",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "CHI",
+          "points": 12.4,
+          "projected": 9.06
+        },
+        {
+          "name": "Buccaneers D/ST",
+          "position": "D/ST",
+          "slot": "BE",
+          "proTeam": "TB",
+          "points": 5.0,
+          "projected": 7.77
+        },
+        {
+          "name": "Braelon Allen",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "NYJ",
+          "points": 19.1,
+          "projected": 10.37
+        }
+      ]
+    },
+    {
+      "week": 16,
+      "phase": "5th-Place Game",
+      "score": 124.5,
+      "projected": 124.5,
+      "opp_name": "The Pisgah Waterdogs",
+      "opp_score": 118.7,
+      "result": "W",
+      "margin": 5.8,
+      "mvp": {
+        "name": "Jahmyr Gibbs",
+        "points": 22.4,
+        "pos": "RB"
+      },
+      "bench_total": 97.72,
+      "starters": [
+        {
+          "name": "Jahmyr Gibbs",
+          "position": "RB",
+          "slot": "RB/WR/TE",
+          "proTeam": "DET",
+          "points": 22.4,
+          "projected": 24.34
+        },
+        {
+          "name": "Brock Bowers",
+          "position": "TE",
+          "slot": "TE",
+          "proTeam": "LV",
+          "points": 14.5,
+          "projected": 14.4
+        },
+        {
+          "name": "Garrett Wilson",
+          "position": "WR",
+          "slot": "WR",
+          "proTeam": "NYJ",
+          "points": 22.1,
+          "projected": 10.47
+        },
+        {
+          "name": "Luther Burden III",
+          "position": "WR",
+          "slot": "WR",
+          "proTeam": "CHI",
+          "points": 3.7,
+          "projected": 10.89
+        },
+        {
+          "name": "Cam Ward",
+          "position": "QB",
+          "slot": "QB",
+          "proTeam": "TEN",
+          "points": 8.5,
+          "projected": 20.79
+        },
+        {
+          "name": "Sean Tucker",
+          "position": "RB",
+          "slot": "RB",
+          "proTeam": "TB",
+          "points": 20.4,
+          "projected": 17.24
+        },
+        {
+          "name": "Texans D/ST",
+          "position": "D/ST",
+          "slot": "D/ST",
+          "proTeam": "HOU",
+          "points": 10.0,
+          "projected": 7.31
+        },
+        {
+          "name": "Matt Gay",
+          "position": "K",
+          "slot": "K",
+          "proTeam": "LV",
+          "points": 10.0,
+          "projected": 10.78
+        },
+        {
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "slot": "RB",
+          "proTeam": "SEA",
+          "points": 12.9,
+          "projected": 12.55
+        }
+      ],
+      "bench": [
+        {
+          "name": "Breece Hall",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "NYJ",
+          "points": 7.0,
+          "projected": 11.9
+        },
+        {
+          "name": "Travis Kelce",
+          "position": "TE",
+          "slot": "BE",
+          "proTeam": "KC",
+          "points": 9.0,
+          "projected": 9.58
+        },
+        {
+          "name": "Ollie Gordon II",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "MIA",
+          "points": 14.3,
+          "projected": 12.42
+        },
+        {
+          "name": "Anthony Richardson Sr.",
+          "position": "QB",
+          "slot": "BE",
+          "proTeam": "IND",
+          "points": 16.42,
+          "projected": 17.61
+        },
+        {
+          "name": "Braelon Allen",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "NYJ",
+          "points": 19.5,
+          "projected": 10.69
+        },
+        {
+          "name": "Samaje Perine",
+          "position": "RB",
+          "slot": "BE",
+          "proTeam": "CIN",
+          "points": 30.1,
+          "projected": 14.3
+        },
+        {
+          "name": "Malachi Fields",
+          "position": "WR",
+          "slot": "BE",
+          "proTeam": "NYG",
+          "points": 1.4,
+          "projected": 6.89
+        }
+      ]
     }
   ],
+  "upcoming": [],
   "top_performances": [
     {
-      "week": 12,
-      "opponent": "The Pisgah Waterdogs",
       "name": "Jahmyr Gibbs",
       "position": "RB",
-      "slot": "RB",
       "proTeam": "DET",
+      "week": 12,
+      "opponent": "The Pisgah Waterdogs",
       "points": 45.7,
       "projected": 23.95
     },
     {
-      "week": 10,
-      "opponent": "Carolina Corndawgz",
       "name": "Jahmyr Gibbs",
       "position": "RB",
-      "slot": "RB",
       "proTeam": "DET",
+      "week": 10,
+      "opponent": "Carolina Corndawgz",
       "points": 40.7,
       "projected": 21.63
     },
     {
-      "week": 5,
-      "opponent": "The Pisgah Waterdogs",
       "name": "Drake Maye",
       "position": "QB",
-      "slot": "QB",
       "proTeam": "NE",
+      "week": 5,
+      "opponent": "The Pisgah Waterdogs",
       "points": 39.46,
       "projected": 18.47
     },
     {
-      "week": 3,
-      "opponent": "Carolina Corndawgz",
       "name": "Jahmyr Gibbs",
       "position": "RB",
-      "slot": "RB",
       "proTeam": "DET",
+      "week": 3,
+      "opponent": "Carolina Corndawgz",
       "points": 37.9,
       "projected": 23.4
     },
     {
-      "week": 5,
-      "opponent": "The Pisgah Waterdogs",
       "name": "Jahmyr Gibbs",
       "position": "RB",
-      "slot": "RB",
       "proTeam": "DET",
+      "week": 5,
+      "opponent": "The Pisgah Waterdogs",
       "points": 35.2,
       "projected": 24.57
     },
     {
-      "week": 10,
-      "opponent": "Carolina Corndawgz",
       "name": "Emmett Johnson",
       "position": "RB",
-      "slot": "RB/WR/TE",
       "proTeam": "KC",
+      "week": 10,
+      "opponent": "Carolina Corndawgz",
       "points": 32.1,
       "projected": 16.73
     },
     {
-      "week": 1,
-      "opponent": "D’s Nuts",
       "name": "Jahmyr Gibbs",
       "position": "RB",
-      "slot": "RB",
       "proTeam": "DET",
+      "week": 1,
+      "opponent": "D’s Nuts",
       "points": 31.1,
       "projected": 20.48
     },
     {
-      "week": 7,
-      "opponent": "Bryce's Bumbling Baboons",
+      "name": "Jahmyr Gibbs",
+      "position": "RB",
+      "proTeam": "DET",
+      "week": 15,
+      "opponent": "Carolina Corndawgz",
+      "points": 28.7,
+      "projected": 20.66
+    },
+    {
       "name": "Drake Maye",
       "position": "QB",
-      "slot": "QB",
       "proTeam": "NE",
+      "week": 7,
+      "opponent": "Bryce's Bumbling Baboons",
       "points": 27.44,
       "projected": 20.59
     },
     {
-      "week": 1,
-      "opponent": "D’s Nuts",
       "name": "David Montgomery",
       "position": "RB",
-      "slot": "RB/WR/TE",
       "proTeam": "HOU",
+      "week": 1,
+      "opponent": "D’s Nuts",
       "points": 27.4,
       "projected": 11.71
     },
     {
-      "week": 11,
-      "opponent": "Sloppy Mudpies",
       "name": "Jahmyr Gibbs",
       "position": "RB",
-      "slot": "RB",
       "proTeam": "DET",
+      "week": 11,
+      "opponent": "Sloppy Mudpies",
       "points": 25.8,
       "projected": 19.8
     },
     {
-      "week": 8,
-      "opponent": "D’s Nuts",
       "name": "Brock Bowers",
       "position": "TE",
-      "slot": "TE",
       "proTeam": "LV",
+      "week": 8,
+      "opponent": "D’s Nuts",
       "points": 24.7,
       "projected": 13.21
-    },
-    {
-      "week": 3,
-      "opponent": "Carolina Corndawgz",
-      "name": "Drake London",
-      "position": "WR",
-      "slot": "WR",
-      "proTeam": "ATL",
-      "points": 23.9,
-      "projected": 12.52
     }
   ],
   "player_leaders": [
@@ -2146,12 +2758,45 @@ window.CAPYBARAS_DATA = {
       "name": "Jahmyr Gibbs",
       "pos": "RB",
       "nfl": "DET",
-      "starts": 11,
-      "pts": 304.4,
-      "avg": 27.67,
-      "proj_diff": 54.79,
+      "starts": 14,
+      "pts": 376.5,
+      "avg": 26.89,
+      "proj_diff": 55.61,
       "high": 45.7,
       "high_wk": 12
+    },
+    {
+      "name": "Drake London",
+      "pos": "WR",
+      "nfl": "ATL",
+      "starts": 14,
+      "pts": 168.7,
+      "avg": 12.05,
+      "proj_diff": -6.59,
+      "high": 23.9,
+      "high_wk": 3
+    },
+    {
+      "name": "Garrett Wilson",
+      "pos": "WR",
+      "nfl": "NYJ",
+      "starts": 12,
+      "pts": 144.8,
+      "avg": 12.07,
+      "proj_diff": 2.24,
+      "high": 22.1,
+      "high_wk": 16
+    },
+    {
+      "name": "Brock Bowers",
+      "pos": "TE",
+      "nfl": "LV",
+      "starts": 10,
+      "pts": 139.2,
+      "avg": 13.92,
+      "proj_diff": 3.35,
+      "high": 24.7,
+      "high_wk": 8
     },
     {
       "name": "Drake Maye",
@@ -2165,46 +2810,24 @@ window.CAPYBARAS_DATA = {
       "high_wk": 5
     },
     {
-      "name": "Drake London",
+      "name": "Luther Burden III",
       "pos": "WR",
-      "nfl": "ATL",
-      "starts": 11,
-      "pts": 127.3,
-      "avg": 11.57,
-      "proj_diff": -12.41,
-      "high": 23.9,
-      "high_wk": 3
-    },
-    {
-      "name": "Garrett Wilson",
-      "pos": "WR",
-      "nfl": "NYJ",
-      "starts": 10,
-      "pts": 107.0,
-      "avg": 10.7,
-      "proj_diff": -14.05,
+      "nfl": "CHI",
+      "starts": 8,
+      "pts": 87.8,
+      "avg": 10.97,
+      "proj_diff": 2.06,
       "high": 21.7,
-      "high_wk": 3
-    },
-    {
-      "name": "Brock Bowers",
-      "pos": "TE",
-      "nfl": "LV",
-      "starts": 7,
-      "pts": 102.2,
-      "avg": 14.6,
-      "proj_diff": 4.79,
-      "high": 24.7,
-      "high_wk": 8
+      "high_wk": 7
     },
     {
       "name": "Travis Kelce",
       "pos": "TE",
       "nfl": "KC",
-      "starts": 5,
-      "pts": 73.6,
-      "avg": 14.72,
-      "proj_diff": 28.47,
+      "starts": 6,
+      "pts": 78.5,
+      "avg": 13.08,
+      "proj_diff": 24.51,
       "high": 22.4,
       "high_wk": 11
     },
@@ -2220,17 +2843,6 @@ window.CAPYBARAS_DATA = {
       "high_wk": 10
     },
     {
-      "name": "Luther Burden III",
-      "pos": "WR",
-      "nfl": "CHI",
-      "starts": 6,
-      "pts": 71.0,
-      "avg": 11.83,
-      "proj_diff": 6.68,
-      "high": 21.7,
-      "high_wk": 7
-    },
-    {
       "name": "Braelon Allen",
       "pos": "RB",
       "nfl": "NYJ",
@@ -2242,37 +2854,48 @@ window.CAPYBARAS_DATA = {
       "high_wk": 8
     },
     {
-      "name": "Jayden Daniels",
-      "pos": "QB",
-      "nfl": "WSH",
-      "starts": 4,
-      "pts": 56.56,
-      "avg": 14.14,
-      "proj_diff": -21.57,
-      "high": 17.66,
-      "high_wk": 1
-    },
-    {
       "name": "Texans D/ST",
       "pos": "D/ST",
       "nfl": "HOU",
-      "starts": 5,
-      "pts": 48.0,
-      "avg": 9.6,
-      "proj_diff": 12.79,
+      "starts": 6,
+      "pts": 58.0,
+      "avg": 9.67,
+      "proj_diff": 15.48,
       "high": 15.0,
       "high_wk": 5
+    },
+    {
+      "name": "Jayden Daniels",
+      "pos": "QB",
+      "nfl": "WSH",
+      "starts": 5,
+      "pts": 56.96,
+      "avg": 11.39,
+      "proj_diff": -42.8,
+      "high": 17.66,
+      "high_wk": 1
     },
     {
       "name": "Breece Hall",
       "pos": "RB",
       "nfl": "NYJ",
-      "starts": 4,
-      "pts": 39.8,
-      "avg": 9.95,
-      "proj_diff": -16.35,
+      "starts": 6,
+      "pts": 52.3,
+      "avg": 8.72,
+      "proj_diff": -27.39,
       "high": 18.8,
       "high_wk": 1
+    },
+    {
+      "name": "Sean Tucker",
+      "pos": "RB",
+      "nfl": "TB",
+      "starts": 2,
+      "pts": 41.7,
+      "avg": 20.85,
+      "proj_diff": 9.5,
+      "high": 21.3,
+      "high_wk": 15
     },
     {
       "name": "Tyler Shough",
@@ -2286,6 +2909,17 @@ window.CAPYBARAS_DATA = {
       "high_wk": 3
     },
     {
+      "name": "Ollie Gordon II",
+      "pos": "RB",
+      "nfl": "MIA",
+      "starts": 5,
+      "pts": 39.6,
+      "avg": 7.92,
+      "proj_diff": -29.33,
+      "high": 13.5,
+      "high_wk": 10
+    },
+    {
       "name": "David Montgomery",
       "pos": "RB",
       "nfl": "HOU",
@@ -2295,40 +2929,31 @@ window.CAPYBARAS_DATA = {
       "proj_diff": -2.25,
       "high": 27.4,
       "high_wk": 1
-    },
-    {
-      "name": "Ollie Gordon II",
-      "pos": "RB",
-      "nfl": "MIA",
-      "starts": 4,
-      "pts": 35.0,
-      "avg": 8.75,
-      "proj_diff": -21.9,
-      "high": 13.5,
-      "high_wk": 10
-    },
-    {
-      "name": "Eddy Pineiro",
-      "pos": "K",
-      "nfl": "SF",
-      "starts": 3,
-      "pts": 23.0,
-      "avg": 7.67,
-      "proj_diff": -4.82,
-      "high": 10.0,
-      "high_wk": 1
     }
   ],
   "h2h": [
     {
-      "opponent": "Carolina Corndawgz",
-      "wins": 2,
+      "opponent": "The Pisgah Waterdogs",
+      "wins": 3,
       "losses": 0,
-      "pf": 272.32,
-      "pa": 216.2,
+      "pf": 424.36,
+      "pa": 332.36,
+      "games": [
+        "W5 (W 178.86-96.94)",
+        "W12 (W 121.00-116.72)",
+        "W16* (W 124.50-118.70)"
+      ]
+    },
+    {
+      "opponent": "Carolina Corndawgz",
+      "wins": 3,
+      "losses": 0,
+      "pf": 387.32,
+      "pa": 316.94,
       "games": [
         "W3 (W 145.60-110.96)",
-        "W10 (W 126.72-105.24)"
+        "W10 (W 126.72-105.24)",
+        "W15* (W 115.00-100.74)"
       ]
     },
     {
@@ -2343,34 +2968,25 @@ window.CAPYBARAS_DATA = {
       ]
     },
     {
-      "opponent": "The Pisgah Waterdogs",
-      "wins": 2,
-      "losses": 0,
-      "pf": 299.86,
-      "pa": 213.66,
-      "games": [
-        "W5 (W 178.86-96.94)",
-        "W12 (W 121.00-116.72)"
-      ]
-    },
-    {
       "opponent": "Bryce's Bumbling Baboons",
       "wins": 1,
-      "losses": 0,
-      "pf": 122.34,
-      "pa": 113.5,
+      "losses": 1,
+      "pf": 231.78,
+      "pa": 231.74,
       "games": [
-        "W7 (W 122.34-113.50)"
+        "W7 (W 122.34-113.50)",
+        "W14 (L 109.44-118.24)"
       ]
     },
     {
       "opponent": "Charlotte Innuendos",
       "wins": 0,
-      "losses": 1,
-      "pf": 101.3,
-      "pa": 128.8,
+      "losses": 2,
+      "pf": 194.5,
+      "pa": 238.32,
       "games": [
-        "W6 (L 101.30-128.80)"
+        "W6 (L 101.30-128.80)",
+        "W13 (L 93.20-109.52)"
       ]
     },
     {
@@ -2397,13 +3013,13 @@ window.CAPYBARAS_DATA = {
     }
   ],
   "pos_breakdown": {
-    "RB": 461.1,
-    "WR": 254.7,
-    "QB": 230.74,
-    "RB/WR/TE": 166.5,
-    "K": 103.0,
-    "D/ST": 103.0,
-    "TE": 175.8
+    "RB": 592.8,
+    "WR": 358.9,
+    "QB": 277.58,
+    "RB/WR/TE": 221.0,
+    "K": 127.0,
+    "D/ST": 142.0,
+    "TE": 217.7
   },
   "draft_class_2026": [
     {
@@ -2413,8 +3029,8 @@ window.CAPYBARAS_DATA = {
       "player": "Jahmyr Gibbs",
       "pos": "RB",
       "nfl": "DET",
-      "status": "Active Core (RB1 overall)",
-      "note": "Inaugural #1 overall franchise pick; 27.67 PPG"
+      "status": "Final Roster (MVP)",
+      "note": "Inaugural #1 pick; 376.50 started pts (26.89 PPG), 45.7-pt W12 record; missed W14 (ankle)"
     },
     {
       "rd": 2,
@@ -2423,8 +3039,8 @@ window.CAPYBARAS_DATA = {
       "player": "Drake London",
       "pos": "WR",
       "nfl": "ATL",
-      "status": "Active Core (WR1)",
-      "note": "31.6% target share; 11 starts"
+      "status": "Released W16 (Concussion)",
+      "note": "14 starts; 23.9 pts W3 & 22.6 W14 before W15 concussion (0.0 pts)"
     },
     {
       "rd": 3,
@@ -2433,8 +3049,8 @@ window.CAPYBARAS_DATA = {
       "player": "Brock Bowers",
       "pos": "TE",
       "nfl": "LV",
-      "status": "IR (TE1 ROS)",
-      "note": "15.6 PPG healthy; 24.7 pts in W8"
+      "status": "Final Roster (TE1)",
+      "note": "10 starts (14.48 PPG); 24.7 pts W8; missed W1–2 (knee) & W11–12 (ankle)"
     },
     {
       "rd": 4,
@@ -2443,8 +3059,8 @@ window.CAPYBARAS_DATA = {
       "player": "Breece Hall",
       "pos": "RB",
       "nfl": "NYJ",
-      "status": "Active Roster",
-      "note": "18.8 pts in W1 debut"
+      "status": "Final Roster",
+      "note": "10 starts; 18.8 pts in W1 debut, tailed off late (2.3 pts W12)"
     },
     {
       "rd": 5,
@@ -2453,8 +3069,8 @@ window.CAPYBARAS_DATA = {
       "player": "Garrett Wilson",
       "pos": "WR",
       "nfl": "NYJ",
-      "status": "Active Core",
-      "note": "10 starts; 21.7 pts in W3"
+      "status": "Final Roster",
+      "note": "12 starts; 21.7 pts W3 and team-high 22.1 pts in W16 finale"
     },
     {
       "rd": 6,
@@ -2463,8 +3079,8 @@ window.CAPYBARAS_DATA = {
       "player": "Jayden Daniels",
       "pos": "QB",
       "nfl": "WSH",
-      "status": "Active QB1",
-      "note": "Dual-threat franchise QB; 17.8 PPG"
+      "status": "Released W14 (Ankle)",
+      "note": "Injured twice: W2 left elbow dislocation (missed W3–4), then W13 opening-drive left ankle roll (0.4 pts)"
     },
     {
       "rd": 7,
@@ -2474,7 +3090,7 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "WSH",
       "status": "Released",
-      "note": "Paired early as WSH stack"
+      "note": "Paired early as WSH stack; dropped mid-season"
     },
     {
       "rd": 8,
@@ -2493,8 +3109,8 @@ window.CAPYBARAS_DATA = {
       "player": "David Montgomery",
       "pos": "RB",
       "nfl": "HOU",
-      "status": "Active Roster",
-      "note": "27.4 pts in W1 debut victory"
+      "status": "Released W14",
+      "note": "3-TD, 27.4-pt eruption in W1 Texans debut vs. Bills"
     },
     {
       "rd": 10,
@@ -2524,7 +3140,7 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "TEN",
       "status": "Released",
-      "note": "Rookie receiver stash"
+      "note": "Later claimed by Pisgah Waterdogs"
     },
     {
       "rd": 13,
@@ -2543,8 +3159,8 @@ window.CAPYBARAS_DATA = {
       "player": "Kyle Monangai",
       "pos": "RB",
       "nfl": "CHI",
-      "status": "Released",
-      "note": "19.4 bench pts in W1"
+      "status": "Released (Re-signed W14)",
+      "note": "19.4 bench pts in W1; re-signed to start in W14 (15.7 pts)"
     },
     {
       "rd": 15,
@@ -2570,51 +3186,47 @@ window.CAPYBARAS_DATA = {
   "current_roster": [
     {
       "slot": "QB",
-      "player": "Jayden Daniels",
+      "player": "Cam Ward",
       "pos": "QB",
-      "nfl": "WSH",
+      "nfl": "TEN",
       "status": "ACTIVE",
-      "avg": 17.8,
-      "w13_proj": 22.8,
-      "ros": 163.9,
-      "acquired": "Draft (Rd 6, Pk 48)",
-      "usage": "99% snaps"
-    },
-    {
-      "slot": "RB",
-      "player": "Jahmyr Gibbs",
-      "pos": "RB",
-      "nfl": "DET",
-      "status": "ACTIVE",
-      "avg": 27.7,
-      "w13_proj": 26.3,
-      "ros": 211.3,
-      "acquired": "Draft (Rd 1, Pk 1)",
-      "usage": "72% snaps, 70.8% rush sh"
-    },
-    {
-      "slot": "RB",
-      "player": "Ollie Gordon II",
-      "pos": "RB",
-      "nfl": "MIA",
-      "status": "ACTIVE",
-      "avg": 10.2,
-      "w13_proj": 12.0,
-      "ros": 120.9,
+      "avg": 16.08,
+      "total_pts": 241.2,
       "acquired": "Waivers / FA",
-      "usage": "75% snaps, 71.1% rush sh"
+      "usage": "Late-season QB1 after Daniels/Maye injuries; 26.1 bench W13, 21.5 W14"
+    },
+    {
+      "slot": "RB",
+      "player": "Emanuel Wilson",
+      "pos": "RB",
+      "nfl": "SEA",
+      "status": "ACTIVE",
+      "avg": 9.39,
+      "total_pts": 112.7,
+      "acquired": "Waivers / FA",
+      "usage": "W16 RB starter (12.9 pts)"
+    },
+    {
+      "slot": "RB",
+      "player": "Sean Tucker",
+      "pos": "RB",
+      "nfl": "TB",
+      "status": "ACTIVE",
+      "avg": 5.04,
+      "total_pts": 65.5,
+      "acquired": "Waivers / FA",
+      "usage": "Consolation breakout RB: 21.3 pts (W15) & 20.4 pts (W16)"
     },
     {
       "slot": "WR",
-      "player": "Drake London",
+      "player": "Garrett Wilson",
       "pos": "WR",
-      "nfl": "ATL",
+      "nfl": "NYJ",
       "status": "ACTIVE",
-      "avg": 11.6,
-      "w13_proj": 12.5,
-      "ros": 124.5,
-      "acquired": "Draft (Rd 2, Pk 16)",
-      "usage": "89% snaps, 31.6% tgt sh"
+      "avg": 11.71,
+      "total_pts": 164.0,
+      "acquired": "Draft (Rd 5, Pk 33)",
+      "usage": "12 starts; 22.1 pts in W16 finale, 21.7 pts in W3"
     },
     {
       "slot": "WR",
@@ -2622,159 +3234,147 @@ window.CAPYBARAS_DATA = {
       "pos": "WR",
       "nfl": "CHI",
       "status": "ACTIVE",
-      "avg": 10.9,
-      "w13_proj": 9.9,
-      "ros": 111.3,
+      "avg": 10.74,
+      "total_pts": 161.1,
       "acquired": "Waivers / FA",
-      "usage": "65% snaps, 19.6% tgt sh"
+      "usage": "Rookie WR waiver gem; 18.2 pts in W15"
     },
     {
       "slot": "TE",
+      "player": "Brock Bowers",
+      "pos": "TE",
+      "nfl": "LV",
+      "status": "ACTIVE",
+      "avg": 14.71,
+      "total_pts": 161.8,
+      "acquired": "Draft (Rd 3, Pk 17)",
+      "usage": "TE1 when healthy (14.7 PPG); missed W1–2 (knee) & W11–12 (ankle)"
+    },
+    {
+      "slot": "FLEX",
+      "player": "Jahmyr Gibbs",
+      "pos": "RB",
+      "nfl": "DET",
+      "status": "QUESTIONABLE",
+      "avg": 26.89,
+      "total_pts": 376.5,
+      "acquired": "Draft (Rd 1, Pk 1)",
+      "usage": "Franchise MVP; 26.7 PPG, 5 games of 30+ pts, W12 45.7-pt record"
+    },
+    {
+      "slot": "D/ST",
+      "player": "Texans D/ST",
+      "pos": "D/ST",
+      "nfl": "HOU",
+      "status": "NORMAL",
+      "avg": 5.8,
+      "total_pts": 87.0,
+      "acquired": "Waivers / FA",
+      "usage": "6 starts; 15.0 pts in W5, 10.0 pts in W16 finale"
+    },
+    {
+      "slot": "K",
+      "player": "Matt Gay",
+      "pos": "K",
+      "nfl": "LV",
+      "status": "ACTIVE",
+      "avg": 10.13,
+      "total_pts": 152.0,
+      "acquired": "Waivers / FA",
+      "usage": "W16 kicker; 14.0 pts (W15), 10.0 pts (W16)"
+    },
+    {
+      "slot": "BE",
+      "player": "Anthony Richardson Sr.",
+      "pos": "QB",
+      "nfl": "IND",
+      "status": "ACTIVE",
+      "avg": 11.02,
+      "total_pts": 77.16,
+      "acquired": "Waivers / FA",
+      "usage": "W15 consolation starter (16.4 pts)"
+    },
+    {
+      "slot": "BE",
+      "player": "Braelon Allen",
+      "pos": "RB",
+      "nfl": "NYJ",
+      "status": "ACTIVE",
+      "avg": 10.92,
+      "total_pts": 163.8,
+      "acquired": "Waivers / FA",
+      "usage": "Late-season RB stash; 19.1 (W15) & 19.5 (W16) on bench"
+    },
+    {
+      "slot": "BE",
       "player": "Travis Kelce",
       "pos": "TE",
       "nfl": "KC",
       "status": "ACTIVE",
-      "avg": 10.8,
-      "w13_proj": 8.9,
-      "ros": 112.1,
+      "avg": 10.69,
+      "total_pts": 160.4,
       "acquired": "Waivers / FA",
-      "usage": "63% snaps, 17.7% tgt sh"
+      "usage": "Key mid-season waiver TE; 20.6 pts in W2, 19.5 on bench W14"
     },
     {
-      "slot": "FLEX",
-      "player": "Emeka Egbuka",
-      "pos": "WR",
-      "nfl": "TB",
+      "slot": "BE",
+      "player": "Ollie Gordon II",
+      "pos": "RB",
+      "nfl": "MIA",
       "status": "ACTIVE",
-      "avg": 9.1,
-      "w13_proj": 9.9,
-      "ros": 100.5,
-      "acquired": "Waiver Claim (Nov 27)",
-      "usage": "80% snaps, 17.6% tgt sh"
-    },
-    {
-      "slot": "D/ST",
-      "player": "Buccaneers D/ST",
-      "pos": "D/ST",
-      "nfl": "TB",
-      "status": "NORMAL",
-      "avg": 8.0,
-      "w13_proj": 7.3,
-      "ros": 62.8,
-      "acquired": "Free Agency (Nov 26)",
-      "usage": "vs. LAC (W13 starter)"
-    },
-    {
-      "slot": "K",
-      "player": "Cam Little",
-      "pos": "K",
-      "nfl": "JAX",
-      "status": "ACTIVE",
-      "avg": 11.4,
-      "w13_proj": 11.4,
-      "ros": 119.3,
-      "acquired": "Waiver Claim (Nov 25)",
-      "usage": "15.0 pts in W12"
+      "avg": 10.08,
+      "total_pts": 131.0,
+      "acquired": "Waivers / FA",
+      "usage": "Mid-season RB waiver pickup; 6 starts"
     },
     {
       "slot": "BE",
       "player": "Breece Hall",
       "pos": "RB",
       "nfl": "NYJ",
-      "status": "BYE",
-      "avg": 11.5,
-      "w13_proj": 0.0,
-      "ros": 113.0,
+      "status": "ACTIVE",
+      "avg": 9.98,
+      "total_pts": 99.8,
       "acquired": "Draft (Rd 4, Pk 32)",
-      "usage": "50% snaps, 50.0% rush sh"
+      "usage": "10 starts; 18.8 pts in W1 debut"
     },
     {
       "slot": "BE",
-      "player": "Garrett Wilson",
-      "pos": "WR",
-      "nfl": "NYJ",
-      "status": "BYE",
-      "avg": 10.8,
-      "w13_proj": 0.0,
-      "ros": 110.3,
-      "acquired": "Draft (Rd 5, Pk 33)",
-      "usage": "87% snaps, 28.3% tgt sh"
-    },
-    {
-      "slot": "BE",
-      "player": "David Montgomery",
+      "player": "Samaje Perine",
       "pos": "RB",
-      "nfl": "HOU",
-      "status": "ACTIVE",
-      "avg": 8.8,
-      "w13_proj": 8.1,
-      "ros": 102.3,
-      "acquired": "Draft (Rd 9, Pk 65)",
-      "usage": "65% snaps, 60.1% rush sh"
+      "nfl": "CIN",
+      "status": "QUESTIONABLE",
+      "avg": 7.46,
+      "total_pts": 111.9,
+      "acquired": "Waivers / FA",
+      "usage": "30.1 pts on W16 bench filling in for injured Chase Brown"
     },
     {
       "slot": "BE",
-      "player": "Rashee Rice",
+      "player": "Malachi Fields",
       "pos": "WR",
-      "nfl": "KC",
+      "nfl": "NYG",
       "status": "ACTIVE",
-      "avg": 8.4,
-      "w13_proj": 8.0,
-      "ros": 102.5,
+      "avg": 5.55,
+      "total_pts": 83.3,
       "acquired": "Waivers / FA",
-      "usage": "55% snaps, 19.1% tgt sh"
-    },
-    {
-      "slot": "BE",
-      "player": "Emmett Johnson",
-      "pos": "RB",
-      "nfl": "KC",
-      "status": "ACTIVE",
-      "avg": 11.4,
-      "w13_proj": 5.8,
-      "ros": 99.9,
-      "acquired": "Waivers / FA",
-      "usage": "74% snaps, 32.1 pts W10"
-    },
-    {
-      "slot": "BE",
-      "player": "Texans D/ST",
-      "pos": "D/ST",
-      "nfl": "HOU",
-      "status": "NORMAL",
-      "avg": 5.6,
-      "w13_proj": 5.8,
-      "ros": 82.8,
-      "acquired": "Waivers / FA",
-      "usage": "15.0 pts in W5; 5 starts"
-    },
-    {
-      "slot": "IR",
-      "player": "Brock Bowers",
-      "pos": "TE",
-      "nfl": "LV",
-      "status": "OUT (IR)",
-      "avg": 15.6,
-      "w13_proj": 0.0,
-      "ros": 128.4,
-      "acquired": "Draft (Rd 3, Pk 17)",
-      "usage": "24.7 pts in W8; W13 Bye"
+      "usage": "Late-season WR depth stash"
     }
   ],
   "league_timeline": [
     {
       "year": 2021,
       "teams": 6,
-      "champion": "Sloppy Mudpies (7-7)",
-      "runner_up": "Incontinentia  Biggus Dickus (9-5)",
+      "champion": "Sloppy Mudpies (7–7)",
+      "runner_up": "Incontinentia Biggus Dickus (9–5)",
       "capybaras": "Pre-expansion",
       "notes": "Inaugural 6-team Cousins & Peeps season"
     },
     {
       "year": 2022,
       "teams": 6,
-      "champion": "Sloppy Mudpies (9-5)",
-      "runner_up": "Columbus Innuendos (7-7)",
+      "champion": "Sloppy Mudpies (9–5)",
+      "runner_up": "Columbus Innuendos (7–7)",
       "capybaras": "Pre-expansion",
       "notes": "Sloppy Mudpies repeat as back-to-back champions"
     },
@@ -2789,26 +3389,26 @@ window.CAPYBARAS_DATA = {
     {
       "year": 2024,
       "teams": 7,
-      "champion": "Stanzo's Fedoras (10-2)",
-      "runner_up": "Little Buff Babies (6-6)",
+      "champion": "Stanzo's Fedoras (10–2)",
+      "runner_up": "Little Buff Babies (6–6)",
       "capybaras": "Pre-expansion",
       "notes": "Expanded to 7 teams (added D's Nuts & The Jocked Straps)"
     },
     {
       "year": 2025,
       "teams": 7,
-      "champion": "Little Buff Babies (7-5)",
-      "runner_up": "Charlotte Innuendos (10-2)",
+      "champion": "Little Buff Babies (7–5)",
+      "runner_up": "Charlotte Innuendos (10–2)",
       "capybaras": "Pre-expansion",
-      "notes": "Little Buff Babies upset 10-2 Charlotte Innuendos in title game"
+      "notes": "Little Buff Babies upset 10–2 Charlotte Innuendos in title game"
     },
     {
       "year": 2026,
       "teams": 8,
-      "champion": "In Progress (Week 13)",
-      "runner_up": "Playoffs Weeks 15–16",
-      "capybaras": "7–5 (4th place, 1,494.84 PF, 65.6% Playoff Prob.)",
-      "notes": "Expanded to 8 teams; Cascavel Capybaras debut with #1 overall pick"
+      "champion": "Charlotte Innuendos (10–4)",
+      "runner_up": "Bryce's Bumbling Baboons (8–6)",
+      "capybaras": "7–7 Reg. / 9–7 Overall (5th Place, Consolation Champion, 1,697.48 PF)",
+      "notes": "8-team expansion; Baboons upset 13–1 Mudpies in semis; Charlotte wins 1st title 128.30–120.24"
     }
   ],
   "league_top_scores": [
